@@ -120,11 +120,15 @@ Track in `COLLABORATION_LOG.md`:
 - Pokrycie kodu: min. 90% dla services/types, min. 30% globalnie
 - Modularność i DRY
 
+
 #### FOR REACT/EXPO PROJECTS
 - Always use tunnel mode: `npx expo start --tunnel`
+- Use Expo CLI and EAS CLI for development, build, and deployment
+- EAS build profiles: development, preview, production
 - Consistent component structure with shared components
 - TypeScript for type safety
 - Jest testing framework (document specific setup)
+- E2E tests: Detox or Maestro
 - Console.log with emoji prefixes for visibility
 
 #### FOR NODE.JS PROJECTS

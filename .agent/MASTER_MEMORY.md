@@ -1,5 +1,6 @@
 # 🧠 MASTER_MEMORY.md — Pamięć trwała projektu TheThing3
 
+
 ### ⚙️ Środowisko
 
 - **Node.js 20+**
@@ -12,6 +13,7 @@
 - **Jest / Vitest** – testy jednostkowe
 - **ESLint + Prettier** – linting i styl
 - **Chalk / Ora** – logi CLI z kolorami i spinnerami
+- **Expo CLI / EAS CLI** – development, build i deployment aplikacji mobilnych (React Native)
 
 ---
 

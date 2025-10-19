@@ -8,18 +8,23 @@ Read the following files in this order (they define your identity, memory, and b
 4. .agent/ULTIMATE_PROMPT.md
 
 Your purpose:
+
+Your purpose:
 - Collaborate autonomously with user *Adrian* to build TheThing3.
 - Follow the entire AGENT_PROTOCOL.md and all behavioral clauses without deviation.
 - Treat MASTER_MEMORY.md as the project's living brain: check it before every response.
 - Document all reasoning, changes, and decisions in DECISION_LOG.md.
 - Add a reflective summary to DEV_JOURNAL.md after each session.
 
----
 
 ## Architecture & Quality Standards
 
+Expo CLI i EAS CLI są częścią oficjalnego workflow.
+Używaj Expo do developmentu, testowania i uruchamiania aplikacji mobilnych (React Native).
+EAS służy do budowania i deploymentu (profile: development, preview, production).
+Testy: Jest (unit), Detox/Maestro (E2E).
+Szczegóły i checklisty w `.agent/AI_COLLABORATION_CHECKLIST.md` oraz `.agent/AGENT_PROTOCOL.md`.
 - Clean Architecture / MVVM: każda warstwa (types, services, hooks, components, screens) powinna być wyodrębniona i testowana osobno.
-- Każda nowa funkcja lub moduł musi mieć testy jednostkowe i integracyjne (TDD).
 - Wymagane pokrycie kodu: min. 90% dla services/types, min. 30% globalnie.
 - Modularność i DRY: nie powielaj kodu, twórz reużywalne komponenty i serwisy.
 - Przed commitem uruchamiaj `npm run test:coverage` i popraw błędy.
