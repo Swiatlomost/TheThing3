@@ -9,19 +9,19 @@ module.exports = {
       branches: 30,
       functions: 30,
       lines: 30,
-      statements: 30
+      statements: 30,
     },
     './src/services/': {
       branches: 90,
       functions: 90,
       lines: 90,
-      statements: 90
+      statements: 90,
     },
     './src/types/': {
       branches: 90,
       functions: 90,
       lines: 90,
-      statements: 90
-    }
-  }
+      statements: 90,
+    },
+  },
 };
