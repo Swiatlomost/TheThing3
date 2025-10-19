@@ -5,7 +5,7 @@ Poniżej znajduje się lista wszystkich sesji przygotowawczych. Odznaczaj kolejn
 - [x] 00-przygotowanie-narzedzi.md
 - [x] 01-konfiguracja-typescript.md
 - [x] 02-konfiguracja-eslint-prettier.md
-- [ ] 03-konfiguracja-jest-testy.md
+- [x] 03-konfiguracja-jest-testy.md
 - [ ] 04-konfiguracja-cicd.md
 - [ ] 05-przykladowy-kod-i-testy.md
 

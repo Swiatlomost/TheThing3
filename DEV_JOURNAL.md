@@ -24,4 +24,6 @@ Sesja 01: tsconfig.json skonfigurowany zgodnie z wymaganiami projektu. Kompilacj
 
 Sesja 02: ESLint i Prettier skonfigurowane zgodnie z wymaganiami projektu. Lintowanie i formatowanie kodu działa poprawnie. Projekt gotowy do dalszej konfiguracji.
 
+Sesja 03: środowisko testowe Jest skonfigurowane, testy i coverage działają poprawnie. Projekt gotowy do dalszego rozwoju i testowania.
+
 Zakończono sesję 00: środowisko developerskie TheThing3 skonfigurowane zgodnie z protokołem. Rozwiązano problemy z zależnościami, potwierdzono działanie narzędzi lint, format, dev. Projekt gotowy do dalszej pracy i dodawania testów.

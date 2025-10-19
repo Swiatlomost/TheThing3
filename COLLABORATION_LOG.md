@@ -23,3 +23,11 @@
 - Zweryfikowano i poprawiono pliki .eslintrc oraz .prettierrc zgodnie z wymaganiami projektu.
 - Lintowanie i formatowanie kodu działa poprawnie (npm run lint, npm run format).
 - Status: sesja 02 zakończona sukcesem.
+
+## 2025-10-19
+
+- Zakończono sesję 03-konfiguracja-jest-testy.
+- Skonfigurowano środowisko testowe (Jest) z TypeScript i coverage.
+- Dodano przykładowy test w src/tests/example.test.ts.
+- Testy uruchamiają się poprawnie, raport coverage generowany.
+- Status: sesja 03 zakończona sukcesem.
