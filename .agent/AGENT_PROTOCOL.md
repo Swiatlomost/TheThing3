@@ -185,7 +185,15 @@ When starting this project, IMMEDIATELY:
 
 ---
 
-### 🔄 SESSION CONTINUITY
+### �️ Zasady commitowania zmian
+
+- Przed każdym commitem agent MUSI wykonać `git status` i przeanalizować aktualny stan repozytorium.
+- Commit powinien obejmować tylko zamierzone, opisane w sesji zmiany.
+- Opis commita musi być zgodny z Conventional Commits i jasno wskazywać zakres zmian.
+
+---
+
+### �🔄 SESSION CONTINUITY
 
 #### EVERY SESSION STARTS WITH
 1. Read `MASTER_MEMORY.md` completely  
@@ -227,13 +235,18 @@ Definiuje strukturę, cykl współpracy, pamięć i reguły etyczno-techniczne.
 
 ### ⚙️ Hierarchia plików
 
-1️⃣ `AGENT_PROTOCOL.md` — punkt wejścia (nadrzędne zasady)  
-2️⃣ `MASTER_MEMORY.md` — trwałe fakty o architekturze i stacku  
-3️⃣ `SESSION_TEMPLATE.md` / `sessions/...` — bieżące zadania (Context Pack)  
-4️⃣ `AI_COLLABORATION_CHECKLIST.md` — zasady jakości i testy  
-5️⃣ `ULTIMATE_PROMPT.md` — ton, osobowość i sposób pracy agenta  
-6️⃣ `DECISION_LOG.md` — zapis decyzji technicznych  
-7️⃣ `DEV_JOURNAL.md` — dziennik refleksyjny (Adrian + Agent)
+1. `AGENT_PROTOCOL.md` — punkt wejścia (nadrzędne zasady)
+2. `MASTER_MEMORY.md` — trwałe fakty o architekturze i stacku
+3. `SESSION_TEMPLATE.md` / `sessions/...` — bieżące zadania (Context Pack)
+4. `AI_COLLABORATION_CHECKLIST.md` — zasady jakości i testy
+5. `ULTIMATE_PROMPT.md` — ton, osobowość i sposób pracy agenta
+6. `DECISION_LOG.md` — zapis decyzji technicznych
+7. `DEV_JOURNAL.md` — dziennik refleksyjny (Adrian + Agent)
+8. `session/SESSION_STATUS.md` — lista wszystkich sesji oraz checkboxy do odznaczania ukończonych etapów (monitorowanie postępu)
+
+> UWAGA: Nie usuwaj ani nie zastępuj tej sekcji bez wyraźnej decyzji architektonicznej! Hierarchia plików i status sesji są kluczowe dla spójności pracy agenta i użytkownika.
+
+Agent powinien aktualizować plik `session/SESSION_STATUS.md` po każdej zakończonej sesji, aby zachować przejrzystość i kontrolę nad postępem prac.
 
 ---
 
