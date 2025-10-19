@@ -7,3 +7,10 @@
 - Testy: brak testów w projekcie, środowisko gotowe do ich dodania.
 - Decyzje: usunięcie expo-cli/eas-cli z package.json, poprawki konfiguracyjne.
 - Status: sesja 00 zakończona sukcesem.
+
+## 2025-10-19
+- Zakończono sesję 01-konfiguracja-typescript.
+- Zweryfikowano i poprawiono tsconfig.json zgodnie z wymaganiami (ESM, strict, outDir, rootDir=src).
+- Kompilacja TypeScript działa poprawnie (npx tsc --noEmit --skipLibCheck).
+- Importy i ścieżki w src/ działają poprawnie.
+- Status: sesja 01 zakończona sukcesem.

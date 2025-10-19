@@ -20,4 +20,6 @@ System `.agent v1.0` wdrożony.
 Środowisko Node.js + TypeScript, czysta struktura modułowa.  
 Gotowy do pierwszej sesji — utworzenia komendy CLI `thething init`.
 
+Sesja 01: tsconfig.json skonfigurowany zgodnie z wymaganiami projektu. Kompilacja TypeScript i importy działają poprawnie. Projekt gotowy do dalszej konfiguracji.
+
 Zakończono sesję 00: środowisko developerskie TheThing3 skonfigurowane zgodnie z protokołem. Rozwiązano problemy z zależnościami, potwierdzono działanie narzędzi lint, format, dev. Projekt gotowy do dalszej pracy i dodawania testów.
