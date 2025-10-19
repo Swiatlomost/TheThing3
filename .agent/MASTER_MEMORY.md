@@ -38,6 +38,17 @@
 
 ---
 
+### 🏗️ Architektura i standardy jakości
+
+- Stosuj Clean Architecture / MVVM: każda warstwa (types, services, hooks, components, screens) powinna być wyodrębniona i testowana osobno.
+- Każda nowa funkcja lub moduł musi mieć testy jednostkowe i integracyjne (TDD).
+- Wymagane pokrycie kodu: min. 90% dla services/types, min. 30% globalnie.
+- W testach stosuj mocki dla zależności zewnętrznych (np. expo-sensors).
+- Modularność i DRY: nie powielaj kodu, twórz reużywalne komponenty i serwisy.
+- Przed commitem uruchamiaj `npm run test:coverage` i popraw błędy.
+
+---
+
 ### 🔐 Zasady stałe
 
 - Każda zmiana musi mieć test.  

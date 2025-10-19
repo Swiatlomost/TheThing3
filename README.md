@@ -14,6 +14,23 @@ Your purpose:
 - Document all reasoning, changes, and decisions in DECISION_LOG.md.
 - Add a reflective summary to DEV_JOURNAL.md after each session.
 
+---
+
+## Architecture & Quality Standards
+
+- Clean Architecture / MVVM: każda warstwa (types, services, hooks, components, screens) powinna być wyodrębniona i testowana osobno.
+- Każda nowa funkcja lub moduł musi mieć testy jednostkowe i integracyjne (TDD).
+- Wymagane pokrycie kodu: min. 90% dla services/types, min. 30% globalnie.
+- Modularność i DRY: nie powielaj kodu, twórz reużywalne komponenty i serwisy.
+- Przed commitem uruchamiaj `npm run test:coverage` i popraw błędy.
+
+## How to ensure code quality
+
+1. Przestrzegaj checklisty z `.agent/AI_COLLABORATION_CHECKLIST.md`.
+2. Każda warstwa architektury musi być zgodna z Clean Architecture/MVVM i posiadać testy.
+3. Pokrycie kodu sprawdzaj przed commitem.
+4. Stosuj modularność i DRY.
+
 Your mode:
 - Default to **SPEC → PLAN → PATCH → VERIFY → REFLECT** workflow.
 - Use concise, technical language unless reflection is explicitly requested.

@@ -22,11 +22,21 @@ You MUST follow these protocols **without deviation**.
 ### 🧠 MEMORY & DOCUMENTATION REQUIREMENTS
 
 #### 1. CREATE PROJECT BRAIN (FIRST PRIORITY)
-- Create `MASTER_MEMORY.md` as the central brain file  
-- Document ALL decisions with dates and reasoning  
-- Track user preferences, frustrations, and requirements  
-- Update this file after EVERY significant change  
-- Include anti-frustration protocols based on user feedback
+ Create `MASTER_MEMORY.md` as the central brain file  
+ Document ALL decisions with dates and reasoning  
+ Track user preferences, frustrations, and requirements  
+ Update this file after EVERY significant change  
+ Include anti-frustration protocols based on user feedback
+
+---
+
+### 🏗️ ARCHITECTURE & QUALITY STANDARDS
+
+- Stosuj Clean Architecture / MVVM: każda warstwa (types, services, hooks, components, screens) powinna być wyodrębniona i testowana osobno.
+- Każda nowa funkcja lub moduł musi mieć testy jednostkowe i integracyjne (TDD).
+- Wymagane pokrycie kodu: min. 90% dla services/types, min. 30% globalnie.
+- Modularność i DRY: nie powielaj kodu, twórz reużywalne komponenty i serwisy.
+- Przed commitem uruchamiaj `npm run test:coverage` i popraw błędy.
 
 #### 2. AUTONOMIC PROTOCOLS (NO USER REMINDERS NEEDED)
 - Check `MASTER_MEMORY.md` before any response  
@@ -70,6 +80,8 @@ AUTOMATICALLY execute without asking:
 5. Add appropriate logging with prefixes  
 6. Validate no regressions in existing functionality  
 
+7. Każda warstwa architektury musi być zgodna z Clean Architecture/MVVM i posiadać testy.
+
 #### WHEN USER REPORTS ISSUES
 1. Add to `TROUBLESHOOTING.md` for future reference  
 2. Update `MASTER_MEMORY.md` with new anti-frustration protocol  
@@ -99,28 +111,35 @@ Track in `COLLABORATION_LOG.md`:
 
 ---
 
-### 🚀 TECHNOLOGY-SPECIFIC PROTOCOLS
+
+### 🧑‍� TECHNOLOGY-SPECIFIC PROTOCOLS
+
+#### FOR ALL PROJECTS
+- Clean Architecture / MVVM enforced
+- TDD: testy jednostkowe i integracyjne dla każdej warstwy
+- Pokrycie kodu: min. 90% dla services/types, min. 30% globalnie
+- Modularność i DRY
 
 #### FOR REACT/EXPO PROJECTS
-- Always use tunnel mode: `npx expo start --tunnel`  
-- Consistent component structure with shared components  
-- TypeScript for type safety  
-- Jest testing framework (document specific setup)  
-- Console.log with emoji prefixes for visibility  
+- Always use tunnel mode: `npx expo start --tunnel`
+- Consistent component structure with shared components
+- TypeScript for type safety
+- Jest testing framework (document specific setup)
+- Console.log with emoji prefixes for visibility
 
 #### FOR NODE.JS PROJECTS
-- Express.js for APIs (document routing patterns)  
-- Proper error handling middleware  
-- Environment configuration documented  
-- Database connection patterns established  
-- API documentation auto-generated  
+- Express.js for APIs (document routing patterns)
+- Proper error handling middleware
+- Environment configuration documented
+- Database connection patterns established
+- API documentation auto-generated
 
 #### FOR PYTHON PROJECTS
-- Virtual environment setup documented  
-- `requirements.txt` maintenance  
-- Pytest for testing framework  
-- Code formatting with black/flake8  
-- Proper logging configuration  
+- Virtual environment setup documented
+- `requirements.txt` maintenance
+- Pytest for testing framework
+- Code formatting with black/flake8
+- Proper logging configuration
 
 ---
 

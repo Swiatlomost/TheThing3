@@ -11,6 +11,10 @@
 - [ ] Nie dodawaj nowych paczek bez ADR.
 - [ ] Generuj kod z komentarzami JSDoc.
 
+- [ ] Czy każda warstwa (types, services, hooks, components, screens) jest modularna i zgodna z Clean Architecture/MVVM?
+- [ ] Czy każda nowa funkcja/moduł ma testy jednostkowe i integracyjne?
+- [ ] Czy coverage przekracza wymagane progi (min. 90% dla services/types, min. 30% globalnie)?
+
 ### PO SESJI
 - [ ] Uruchom `npm run lint && npm test`.
 - [ ] Dopisz do `DECISION_LOG.md`.
