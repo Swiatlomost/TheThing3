@@ -1,0 +1,33 @@
+# Node.js
+node_modules/
+dist/
+.env
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Jest
+coverage/
+
+# Expo/EAS
+.expo/
+.expo-shared/
+
+# System
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Lock files
+package-lock.json
+yarn.lock
+
+# Misc
+scripts/*.sh

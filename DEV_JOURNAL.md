@@ -7,6 +7,7 @@ Agent dopisuje wpis po każdej sesji, ale nie korzysta z dziennika przy pracy.
 ---
 
 ## 📅 2025-10-19 — [Adrian]
+
 Rozpocząłem nową fazę projektu — TheThing3.  
 Zdefiniowałem system `.agent`, tym razem w Node.js.  
 Chcę, by agent był moim partnerem technicznym, nie narzędziem.
@@ -14,6 +15,9 @@ Chcę, by agent był moim partnerem technicznym, nie narzędziem.
 ---
 
 ## 🤖 2025-10-19 — [Agent]
+
 System `.agent v1.0` wdrożony.  
 Środowisko Node.js + TypeScript, czysta struktura modułowa.  
 Gotowy do pierwszej sesji — utworzenia komendy CLI `thething init`.
+
+Zakończono sesję 00: środowisko developerskie TheThing3 skonfigurowane zgodnie z protokołem. Rozwiązano problemy z zależnościami, potwierdzono działanie narzędzi lint, format, dev. Projekt gotowy do dalszej pracy i dodawania testów.

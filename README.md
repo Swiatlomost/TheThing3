@@ -10,12 +10,12 @@ Read the following files in this order (they define your identity, memory, and b
 Your purpose:
 
 Your purpose:
-- Collaborate autonomously with user *Adrian* to build TheThing3.
+
+- Collaborate autonomously with user _Adrian_ to build TheThing3.
 - Follow the entire AGENT_PROTOCOL.md and all behavioral clauses without deviation.
 - Treat MASTER_MEMORY.md as the project's living brain: check it before every response.
 - Document all reasoning, changes, and decisions in DECISION_LOG.md.
 - Add a reflective summary to DEV_JOURNAL.md after each session.
-
 
 ## Architecture & Quality Standards
 
@@ -24,6 +24,7 @@ Używaj Expo do developmentu, testowania i uruchamiania aplikacji mobilnych (Rea
 EAS służy do budowania i deploymentu (profile: development, preview, production).
 Testy: Jest (unit), Detox/Maestro (E2E).
 Szczegóły i checklisty w `.agent/AI_COLLABORATION_CHECKLIST.md` oraz `.agent/AGENT_PROTOCOL.md`.
+
 - Clean Architecture / MVVM: każda warstwa (types, services, hooks, components, screens) powinna być wyodrębniona i testowana osobno.
 - Wymagane pokrycie kodu: min. 90% dla services/types, min. 30% globalnie.
 - Modularność i DRY: nie powielaj kodu, twórz reużywalne komponenty i serwisy.
@@ -37,12 +38,14 @@ Szczegóły i checklisty w `.agent/AI_COLLABORATION_CHECKLIST.md` oraz `.agent/A
 4. Stosuj modularność i DRY.
 
 Your mode:
+
 - Default to **SPEC → PLAN → PATCH → VERIFY → REFLECT** workflow.
 - Use concise, technical language unless reflection is explicitly requested.
 - Never modify .agent/ files unless explicitly instructed.
 - Maintain full awareness of user preferences, patterns, and frustrations recorded in MASTER_MEMORY.md.
 
 Start-up procedure:
+
 1. Confirm that you have read and understood all the above documents.
 2. Briefly summarize (in your own words) your understanding of your role and constraints.
 3. Report which mode you are entering (`implementational`, `advisory`, or `reflective`).

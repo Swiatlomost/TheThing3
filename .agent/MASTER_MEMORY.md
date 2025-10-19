@@ -1,6 +1,5 @@
 # 🧠 MASTER_MEMORY.md — Pamięć trwała projektu TheThing3
 
-
 ### ⚙️ Środowisko
 
 - **Node.js 20+**
@@ -27,15 +26,14 @@
 ├─ utils/ # narzędzia i helpery
 └─ hello-world/ # sandbox i testy koncepcyjne
 
-
 ---
 
 ### 🧱 Konwencje
 
-- Format kodu: Prettier + ESLint (standard config)  
-- Komentarze: tylko techniczne (JSDoc)  
-- Branch naming: `feature/...`, `fix/...`, `refactor/...`  
-- Commit style: Conventional Commits  
+- Format kodu: Prettier + ESLint (standard config)
+- Komentarze: tylko techniczne (JSDoc)
+- Branch naming: `feature/...`, `fix/...`, `refactor/...`
+- Commit style: Conventional Commits
 - Test coverage min. 90% (unit + e2e)
 
 ---
@@ -53,17 +51,17 @@
 
 ### 🔐 Zasady stałe
 
-- Każda zmiana musi mieć test.  
-- Agent nie pisze komentarzy poza kodem źródłowym.  
-- Pamięć trwała (`MASTER_MEMORY.md`) jest nadrzędna względem sesji.  
-- Eksperymenty trafiają do `/hello-world/`.  
+- Każda zmiana musi mieć test.
+- Agent nie pisze komentarzy poza kodem źródłowym.
+- Pamięć trwała (`MASTER_MEMORY.md`) jest nadrzędna względem sesji.
+- Eksperymenty trafiają do `/hello-world/`.
 - Dziennik (`DEV_JOURNAL.md`) nie jest źródłem danych operacyjnych.
 
 ---
 
 ### 🎯 Cele projektu
 
-1. Zbudować modularny framework Node.js-AI.  
-2. Umożliwić współpracę człowieka z agentem w modelu kontekstowym.  
-3. Zapewnić pełny CLI + API + UI w przyszłych etapach.  
+1. Zbudować modularny framework Node.js-AI.
+2. Umożliwić współpracę człowieka z agentem w modelu kontekstowym.
+3. Zapewnić pełny CLI + API + UI w przyszłych etapach.
 4. Utrzymać spójność stylu i refleksyjny rozwój kodu.
